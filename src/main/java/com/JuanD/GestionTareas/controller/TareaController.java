@@ -82,6 +82,6 @@ public class TareaController {
     @GetMapping("/estadisticas")
     public ResponseEntity<HttpGlobalResponse<Map<String, Object>>> getStatistics() {
         Map<String, Object> statistics = tareaService.getStatistics();
-        return ResponseEntity.ok(new HttpGlobalResponse<>(true, "Statistics retrieved successfully", statistics));
+        return ResponseEntity.ok(new HttpGlobalResponse<>(true, "Estadísticas recuperadas correctamente", statistics));
     }
 }
